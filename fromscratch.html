@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A visual guide to the sports I enjoy: soccer and basketball.">
+    <title>Game Day | Adam Bennett</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#top">GAME<span>DAY</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#sports">The sports</a>
+            <a href="#gameplan">My game plan</a>
+            <a href="#data">By the numbers</a>
+            <a href="webapp.html">Play Snake ↗</a>
+            <a class="resume-link" href="index.html">Back to my resume ↗</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">A little page about a big passion</p>
+                <h1>Good games.<br><span>Great energy.</span></h1>
+                <p class="hero-intro">Soccer and basketball bring together movement, teamwork, and those moments that get everyone on their feet. Here’s what I enjoy about both.</p>
+                <a class="button" href="#sports">Explore the sports <span aria-hidden="true">↓</span></a>
+                <a class="button" href="webapp.html" style="background:#ff784f;margin-left:.5rem">Play Neon Snake ↗</a>
+            </div>
+            <div class="hero-photo-wrap">
+                <img class="hero-photo" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Soccer ball on a field in a stadium" />
+                <div class="photo-label"><span class="live-dot"></span> PLAY WITH PURPOSE</div>
+                <div class="hero-stamp" aria-hidden="true">TEAM<br>FIRST</div>
+            </div>
+            <a class="scroll-cue" href="#sports">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </section>
+
+        <section class="sports-section" id="sports">
+            <div class="section-heading">
+                <p class="eyebrow">Two games, one love of competition</p>
+                <h2>Pick your <span>court.</span><br>Pick your <span>field.</span></h2>
+            </div>
+            <div class="sport-grid">
+                <article class="sport-card soccer-card">
+                    <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Soccer players competing on a green field" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="sport-number">01 / FIELD</div>
+                    <div class="sport-card-copy"><span class="sport-icon" aria-hidden="true">⚽</span><h3>Soccer</h3><p>One pass can change everything. Soccer rewards patience, quick thinking, and trust between teammates.</p></div>
+                </article>
+                <article class="sport-card basketball-card">
+                    <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Basketball court and hoop" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="sport-number">02 / COURT</div>
+                    <div class="sport-card-copy"><span class="sport-icon" aria-hidden="true">🏀</span><h3>Basketball</h3><p>Fast breaks, sharp passes, and the whole team moving as one make every possession exciting.</p></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="gameplan-section" id="gameplan">
+            <div class="gameplan-image">
+                <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Players preparing together before a game" loading="lazy">
+                <span class="image-caption">THE BEST PLAYS START TOGETHER</span>
+            </div>
+            <div class="gameplan-copy">
+                <p class="eyebrow">A simple game-day mindset</p>
+                <h2>Bring the<br><span>right energy.</span></h2>
+                <p>Every game has its own rhythm. This is a short game-day routine I like as a reminder to be ready, stay positive, and enjoy being part of a team.</p>
+                <ol class="routine-list">
+                    <li><span>01</span><div><strong>Get ready</strong><ul><li>Bring what you need</li><li>Warm up and focus</li></ul></div></li>
+                    <li><span>02</span><div><strong>Play together</strong><ul><li>Communicate and encourage</li><li>Keep working for the team</li></ul></div></li>
+                    <li><span>03</span><div><strong>Enjoy the game</strong><ul><li>Stay present</li><li>Learn from every play</li></ul></div></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="video-section">
+            <div class="section-heading centered">
+                <p class="eyebrow">A little inspiration</p>
+                <h2>Basketball is a <span>team game.</span></h2>
+                <p>FIBA coach Gregg Popovich talks through the ideas behind a team-first style of basketball.</p>
+            </div>
+            <div class="video-frame">
+                <iframe src="https://www.youtube-nocookie.com/embed/XBZTPtENQCY" title="FIBA: Gregg Popovich on basketball fundamentals and team play" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="data-section" id="data">
+            <div class="section-heading">
+                <p class="eyebrow">Sports meet stats</p>
+                <h2>Explore the <span>NBA shot map.</span></h2>
+                <p>This interactive Tableau visualization shows NBA shooting hot spots. Try exploring the chart and its controls.</p>
+            </div>
+            <div class="tableau-frame">
+                <iframe src="https://public.tableau.com/views/NBAHotSpots/NBAHotSpots?:showVizHome=no&amp;:embed=true" title="Interactive NBA Hot Spots visualization on Tableau Public" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <p class="source-link">Visualization by <a href="https://public.tableau.com/app/profile/alexandervar/viz/NBAHotSpots/NBAHotSpots" target="_blank" rel="noopener noreferrer">Alexander Varlamov on Tableau Public ↗</a></p>
+        </section>
+
+        <section class="closing-section">
+            <p class="eyebrow">Thanks for stopping by</p>
+            <h2>See you at<br><span>game time.</span></h2>
+            <a class="button light-button" href="index.html">Back to Adam’s resume <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer class="footer"><a class="brand" href="#top">GAME<span>DAY</span></a><p>Made by Adam Bennett · A page about the sports I love</p><a class="footer-game" href="webapp.html">Play Neon Snake ↗</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
+
+

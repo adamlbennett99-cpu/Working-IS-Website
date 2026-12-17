@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Resume for Adam Bennett, student, athlete, and team leader." />
+    <meta name="author" content="Adam Bennett" />
+    <meta name="theme-color" content="#172946" />
+    <title>Adam Bennett | Resume</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <style>
+        :root { --ink:#172946; --muted:#56677a; --paper:#f5f7fb; --blue:#4468e8; --orange:#ff925c; --mint:#37bca0; --purple:#9d75de; }
+        html { scroll-behavior:smooth; }
+        body { background:var(--paper); color:var(--ink); font-family:'DM Sans',sans-serif; }
+        #sideNav { background:linear-gradient(165deg,#172946,#294c71) !important; box-shadow:0 8px 30px #17294622; }
+        .navbar-brand { font-family:'Manrope',sans-serif; font-weight:800; letter-spacing:.02em; }
+        .resume-section { min-height:auto; padding:6rem 0; }
+        .resume-section-content { max-width:58rem; }
+        h1,h2,h3 { color:var(--ink); font-family:'Manrope',sans-serif; letter-spacing:-.035em; }
+        h1 { font-size:clamp(3.4rem,9vw,6rem); line-height:.98; }
+        h2 { font-size:clamp(2.3rem,6vw,3.25rem); margin-bottom:2rem !important; }
+        h3 { font-size:1.35rem; }
+        .text-primary { color:var(--blue) !important; }
+        .eyebrow { color:var(--blue); font-size:.78rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+        .intro { max-width:47rem; color:var(--muted); font-size:1.2rem; line-height:1.8; }
+        .hero { position:relative; overflow:hidden; background:radial-gradient(ellipse at 90% 15%,#dcd5ff 0,transparent 35%),radial-gradient(ellipse at 75% 85%,#c9f1e9 0,transparent 36%),linear-gradient(135deg,#fff 0%,#f2f5ff 100%); }
+        .hero .resume-section-content { position:relative; z-index:1; }
+        .hero-art { position:absolute; right:5%; top:18%; width:190px; height:190px; opacity:.85; }
+        .contact { display:flex; flex-wrap:wrap; gap:.75rem; }
+        .contact a { display:inline-flex; align-items:center; gap:.5rem; background:#fff; border:1px solid #e4e8f1; border-radius:999px; color:#28405d; padding:.65rem 1rem; text-decoration:none; box-shadow:0 5px 18px #1729460c; }
+        .contact a:hover { border-color:var(--blue); color:var(--blue); }
+        .resume-card { background:#fff; border:1px solid #e6eaf2; border-radius:1.1rem; padding:1.5rem; box-shadow:0 12px 30px #1729460a; transition:transform .2s,box-shadow .2s; }
+        .resume-card:hover { transform:translateY(-4px); box-shadow:0 18px 36px #17294616; }
+        .resume-card p { color:var(--muted); margin-bottom:0; line-height:1.7; }
+        .metric { min-height:175px; overflow:hidden; position:relative; }
+        .metric:after { content:''; position:absolute; width:110px; height:110px; right:-24px; bottom:-36px; border-radius:50%; opacity:.14; background:currentColor; }
+        .metric .big { font-family:'Manrope',sans-serif; font-size:2.35rem; font-weight:800; letter-spacing:-.06em; }
+        .metric.blue { color:var(--blue); background:linear-gradient(145deg,#fff,#eef1ff); }
+        .metric.orange { color:#d56b37; background:linear-gradient(145deg,#fff,#fff0e8); }
+        .metric.mint { color:#178c78; background:linear-gradient(145deg,#fff,#e8faf5); }
+        .metric h3 { color:inherit; }
+        .icon-bubble { width:48px; height:48px; display:grid; place-items:center; border-radius:15px; background:#e9edff; color:var(--blue); font-size:1.35rem; margin-bottom:1rem; }
+        .timeline { border-left:2px solid #dce3f3; margin-left:.7rem; padding-left:1.5rem; }
+        .timeline-item { position:relative; }
+        .timeline-item:before { content:''; position:absolute; left:-2.03rem; top:1.6rem; width:14px; height:14px; border:3px solid var(--paper); border-radius:50%; background:var(--mint); box-shadow:0 0 0 2px #bdebe2; }
+        .skill-list { display:flex; flex-wrap:wrap; gap:.65rem; padding:0; list-style:none; }
+        .skill-list li { background:#fff; border:1px solid #e3e8f2; border-radius:999px; color:#344957; font-size:.95rem; padding:.6rem 1rem; box-shadow:0 4px 12px #17294608; }
+        .interest-card { text-align:center; padding:1.25rem .75rem; }
+        .interest-card .symbol { display:block; font-size:2rem; margin-bottom:.4rem; }
+        .interest-card strong { color:var(--ink); }
+        .band { background:linear-gradient(115deg,#edf1ff,#e7f8f4); border-radius:1.4rem; padding:2rem; }
+        hr { border-color:#e4e8f0; opacity:1; }
+        footer { color:var(--muted); }
+        .sports-visuals { background:linear-gradient(130deg,#172946,#254d68); border-radius:1.5rem; padding:2rem; color:#fff; position:relative; overflow:hidden; }
+        .sports-visuals:after { content:""; position:absolute; width:240px; height:240px; right:-85px; top:-100px; border:1px solid #ffffff26; border-radius:50%; box-shadow:0 0 0 26px #ffffff0b,0 0 0 54px #ffffff08; }
+        .sport-tile { position:relative; z-index:1; height:100%; display:flex; align-items:center; gap:1.1rem; border:1px solid #ffffff30; border-radius:1rem; padding:1rem; background:#ffffff0d; }
+        .sport-art { width:112px; min-width:112px; height:112px; }
+        .sport-tile h3 { color:#fff; margin-bottom:.35rem; }
+        .sport-tile p { color:#d7e6f2; margin:0; line-height:1.5; }
+        .sport-tag { color:#ffd28a; font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+        @media(max-width:991.98px) { .resume-section { padding:4.5rem 1.5rem; } .hero-art { width:130px;height:130px;right:5%;top:10%;opacity:.45; } }
+        @media(max-width:575px) { .hero-art { display:none; } }
+        @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .resume-card { transition:none; } }
+    </style>
+</head>
+<body id="page-top">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav" aria-label="Main navigation">
+        <a class="navbar-brand js-scroll-trigger" href="#page-top">Adam Bennett</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarResponsive"><ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#highlights">Highlights</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#sports">Sports</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
+            <li class="nav-item"><a class="nav-link" href="fromscratch.html">Sports page ↗</a></li>
+        </ul></div>
+    </nav>
+    <main class="container-fluid p-0">
+        <section class="resume-section hero" id="about">
+            <svg class="hero-art" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="77" fill="#4468e8" opacity=".12"/><circle cx="100" cy="100" r="52" fill="none" stroke="#4468e8" stroke-width="2" stroke-dasharray="5 7"/><path d="M62 106l24 24 52-61" fill="none" stroke="#37bca0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="157" cy="45" r="11" fill="#ff925c"/><circle cx="40" cy="145" r="8" fill="#9d75de"/></svg>
+            <div class="resume-section-content">
+                <p class="eyebrow mb-3">Student <span aria-hidden="true">✦</span> Athlete <span aria-hidden="true">✦</span> Team Leader</p>
+                <h1 class="mb-4">Adam <span class="text-primary">Bennett</span></h1>
+                <p class="intro mb-4">Hardworking and easy to work with, I’m a fast learner who enjoys using technology and working with people. As a varsity lacrosse captain, I value leadership, teamwork, and building genuine relationships.</p>
+                <p class="contact mb-0"><a href="tel:+18018199893"><span aria-hidden="true">☎</span> 801-819-9893</a><a href="mailto:adamlbennett99@gmail.com"><span aria-hidden="true">✉</span> adamlbennett99@gmail.com</a></p>
+            </div>
+        </section>
+        <hr class="m-0" />
+        <section class="resume-section" id="highlights"><div class="resume-section-content">
+            <p class="eyebrow mb-2">A few things I’m proud of</p><h2>Highlights</h2>
+            <div class="row g-3">
+                <div class="col-md-4"><div class="resume-card metric blue h-100"><div class="icon-bubble">✦</div><h3 class="big mb-1">3.976</h3><p>GPA · High Honor Roll</p></div></div>
+                <div class="col-md-4"><div class="resume-card metric orange h-100"><div class="icon-bubble" style="background:#ffeadf;color:#d56b37">◎</div><h3 class="big mb-1">25</h3><p>ACT score</p></div></div>
+                <div class="col-md-4"><div class="resume-card metric mint h-100"><div class="icon-bubble" style="background:#ddf6ef;color:#178c78">♜</div><h3 class="big mb-1">Captain</h3><p>Varsity lacrosse</p></div></div>
+            </div>
+        </div></section>
+        <hr class="m-0" />
+        <section class="resume-section" id="sports"><div class="resume-section-content">
+            <div class="sports-visuals"><p class="sport-tag mb-2">Game day energy</p><h2 class="text-white mb-4">On the Field &amp; Court</h2><div class="row g-3">
+                <div class="col-md-6"><div class="sport-tile"><svg class="sport-art" viewBox="0 0 120 120" role="img" aria-label="Illustration of a soccer ball"><circle cx="60" cy="60" r="47" fill="#f7fbff"/><path d="M60 39l17 12-7 20H50l-7-20z" fill="#27496b"/><path d="M60 13l10 9-4 17H54l-4-17zM101 42l-5 14-19-5-7-20 11-9zM87 96l-15-5 5-20h20l8 13zM33 96l-10-12 12-15h18l5 20zM19 42l16-11 8 20-8 17-17-4z" fill="#27496b"/><circle cx="60" cy="60" r="47" fill="none" stroke="#dcecf8" stroke-width="3"/></svg><div><h3>Soccer</h3><p>One of the sports I love to play and follow.</p></div></div></div>
+                <div class="col-md-6"><div class="sport-tile"><svg class="sport-art" viewBox="0 0 120 120" role="img" aria-label="Illustration of a basketball"><circle cx="60" cy="60" r="47" fill="#ffad58"/><path d="M13 60h94M60 13v94M27 27c19 17 27 36 33 66M93 27C74 44 66 63 60 93" fill="none" stroke="#a84e28" stroke-width="4"/><circle cx="60" cy="60" r="47" fill="none" stroke="#fff2d8" stroke-width="3"/></svg><div><h3>Basketball</h3><p>A sport I enjoy for the pace and teamwork.</p></div></div></div>
+            </div></div>
+        </div></section>
+        <hr class="m-0" />
+        <section class="resume-section" id="experience"><div class="resume-section-content">
+            <p class="eyebrow mb-2">Showing up for the team</p><h2>Experience &amp; Leadership</h2>
+            <div class="timeline">
+                <article class="resume-card timeline-item mb-3">
+                    <div class="icon-bubble">♜</div><p class="eyebrow">Athletics · Team leadership</p>
+                    <h3>Varsity Lacrosse Captain</h3>
+                    <p>Help set a strong example for teammates, support a positive team culture, and keep working toward shared goals. This role reflects leadership, commitment, and being dependable as part of a team.</p>
+                </article>
+                <article class="resume-card timeline-item">
+                    <div class="icon-bubble" style="background:#fff0e8;color:#d56b37">↗</div><p class="eyebrow" style="color:#d56b37">Strengths I bring</p>
+                    <h3>Ready to learn and contribute</h3>
+                    <p>Quick to pick up new ideas, comfortable with technology, hardworking, and easy to work with. I enjoy meeting people and building genuine connections.</p>
+                </article>
+            </div>
+        </div></section>
+        <hr class="m-0" />
+        <section class="resume-section" id="education"><div class="resume-section-content">
+            <p class="eyebrow mb-2">Academic record</p><h2>Education</h2>
+            <div class="band"><div class="row align-items-center g-3"><div class="col-auto"><div class="icon-bubble mb-0" style="width:62px;height:62px;font-size:1.7rem">✎</div></div><div class="col"><h3 class="mb-1">Brigham Young University</h3><p class="mb-2" style="color:var(--muted)">Freshman · Pre-business</p><h3 class="mb-1 mt-3">Woods Cross High School</h3><p class="mb-0" style="color:var(--muted)">Graduate · GPA 3.976 <span aria-hidden="true">·</span> ACT 25 <span aria-hidden="true">·</span> High Honor Roll</p></div></div></div>
+        </div></section>
+        <hr class="m-0" />
+        <section class="resume-section" id="interests"><div class="resume-section-content">
+            <p class="eyebrow mb-2">Outside the classroom</p><h2>Interests &amp; Strengths</h2>
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-md-3"><div class="resume-card interest-card h-100"><span class="symbol" aria-hidden="true">⚽</span><strong>Soccer</strong></div></div>
+                <div class="col-6 col-md-3"><div class="resume-card interest-card h-100"><span class="symbol" aria-hidden="true">🏀</span><strong>Basketball</strong></div></div>
+                <div class="col-6 col-md-3"><div class="resume-card interest-card h-100"><span class="symbol" aria-hidden="true">🌿</span><strong>Nature</strong></div></div>
+                <div class="col-6 col-md-3"><div class="resume-card interest-card h-100"><span class="symbol" aria-hidden="true">🤝</span><strong>Time with people</strong></div></div>
+            </div>
+            <ul class="skill-list" aria-label="Skills and strengths"><li>Leadership</li><li>Fast learner</li><li>Technology</li><li>Hardworking</li><li>Easy to work with</li><li>Teamwork</li><li>Relationship building</li></ul>
+        </div></section>
+        <footer class="container pb-5"><p class="small mb-0">Adam Bennett <span aria-hidden="true">·</span> Resume</p></footer>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
+
+
+
+
